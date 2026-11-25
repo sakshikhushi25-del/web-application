@@ -1,0 +1,16 @@
+import { ArrowRight, BellRing, Check, HeartPulse, ShieldCheck, Sparkles } from "lucide-react";
+import { Link } from "react-router-dom";
+
+export default function Home() {
+  return (
+    <main className="landing">
+      <nav className="landing-nav"><Link className="brand landing-brand" to="/"><span className="brand-mark"><HeartPulse size={21} /></span><span>Medi<span>Care</span></span></Link><div><Link className="landing-login" to="/login">Log in</Link><Link className="button button-primary landing-cta" to="/register">Get started <ArrowRight size={17} /></Link></div></nav>
+      <section className="hero">
+        <div className="hero-copy"><div className="eyebrow"><Sparkles size={14} /> YOUR HEALTH, IN GOOD HANDS</div><h1>A little reminder.<br /><span>A healthier you.</span></h1><p>Keep your medicines organized, never miss a dose, and feel confident about your everyday care.</p><div className="hero-actions"><Link className="button button-primary" to="/register">Create your free account <ArrowRight size={17} /></Link><Link className="hero-secondary" to="/login">I already have an account</Link></div><div className="hero-trust"><span><Check size={14} /> Private & secure</span><span><Check size={14} /> Easy to use</span><span><Check size={14} /> Always with you</span></div></div>
+        <div className="hero-visual"><div className="hero-orb" /><div className="hero-card hero-card-main"><div className="hero-card-heading"><div><small>YOUR DAILY PLAN</small><h3>Today's care</h3></div><div className="hero-date">MON<br /><b>24</b></div></div><div className="preview-dose dose-done"><span className="preview-pill"><HeartPulse size={17} /></span><span><strong>Vitamin D3</strong><small>1 tablet · 8:00 AM</small></span><span className="preview-check"><Check size={15} /></span></div><div className="preview-dose"><span className="preview-pill preview-blue"><BellRing size={17} /></span><span><strong>Daily multivitamin</strong><small>1 capsule · 1:00 PM</small></span><span className="preview-time">Soon</span></div><div className="hero-progress"><span>Daily progress</span><strong>1 of 3</strong><div><i /></div><small>You're off to a great start!</small></div></div><div className="floating-card floating-notice"><span className="floating-icon"><BellRing size={17} /></span><span><strong>Time for your dose</strong><small>Gentle reminders, right on time</small></span></div><div className="floating-card floating-safe"><ShieldCheck size={20} /><span>Care that keeps you on track</span></div></div>
+      </section>
+      <section className="landing-features"><div><div className="feature-icon feature-lavender"><HeartPulse size={20} /></div><h3>Everything in one place</h3><p>Keep your medicine list and instructions organized and easy to find.</p></div><div><div className="feature-icon feature-mint"><BellRing size={20} /></div><h3>Reminders that help</h3><p>Simple schedule and browser alerts make it easier to remember each dose.</p></div><div><div className="feature-icon feature-yellow"><ShieldCheck size={20} /></div><h3>Your health, your privacy</h3><p>Your information is protected and only accessible through your account.</p></div></section>
+      <footer className="landing-footer">MediCare <span>·</span> A calmer way to manage your daily care.</footer>
+    </main>
+  );
+}
